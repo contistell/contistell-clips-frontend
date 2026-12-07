@@ -8,8 +8,8 @@ local setup through opening a pull request.
 ### 1. Find a small issue
 
 Start with the
-[good first issues](https://github.com/ellaehi20-tech/clips-frontend/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22).
-You can also browse [open issues](https://github.com/ellaehi20-tech/clips-frontend/issues)
+[good first issues](https://github.com/contistell/contistell-clips-frontend/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22).
+You can also browse [open issues](https://github.com/contistell/contistell-clips-frontend/issues)
 and look for a clearly scoped bug or documentation improvement.
 
 Before starting, add a short comment that you would like to work on the issue.
@@ -18,12 +18,12 @@ change may affect public behavior or application architecture.
 
 ### 2. Fork and clone the repository
 
-Fork `ellaehi20-tech/clips-frontend` on GitHub, then clone your fork:
+Fork `contistell/contistell-clips-frontend` on GitHub, then clone your fork:
 
 ```bash
-git clone https://github.com/<your-github-username>/clips-frontend.git
-cd clips-frontend
-git remote add upstream https://github.com/ellaehi20-tech/clips-frontend.git
+git clone https://github.com/<your-github-username>/contistell-clips-frontend.git
+cd contistell-clips-frontend
+git remote add upstream https://github.com/ellaehi20-tech/contistell-clips-frontend.git
 git fetch upstream
 ```
 
@@ -117,7 +117,7 @@ git push -u origin fix/short-description
 ### 8. Open a pull request
 
 Open a pull request from `fix/short-description` to
-`ellaehi20-tech/clips-frontend:main`.
+`contistell/contistell-clips-frontend:main`.
 
 In the PR description:
 
